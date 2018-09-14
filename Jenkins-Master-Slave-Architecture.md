@@ -9,3 +9,7 @@ Jenkins master is used to handle following things:
 * Monitor the slaves (possibly taking them online and offline as required).
 * Recording and presenting the build results.
 * A Master instance of Jenkins can also execute build jobs directly.
+
+
+### References:
+1. http://www.infobeans.com/opensourceblog/miscellaneous/jenkins-master-slave-configuration/
