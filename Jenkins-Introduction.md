@@ -1,7 +1,19 @@
 # Jenkins Introduction
-* Jenkins is an open source automation tool that implements the CI-CD practices in deployment ecosystem
-* An efficient platform to configure automated building, testing, packaging, and deploying
+* Jenkins is a simple and sophisticated automated deployment tool 
+* Open source automation tool that implements the CI-CD practices in deployment ecosystem
+* An efficient platform to configure automated building, testing, packaging, and deployment
 * we can easily optimise and launch large -scale deployments with Jenkins
+
+### Some Questions
+* What is Building of software?
+* What is meant by Testing?
+* What is Packaging?
+* What is Deployment?
+* What is Meant by Continuous Integration?
+
+### Continuous Integration
+Is the software engineering practice, of merging all developers working copies to a shared mainline, several tomes a day
+
 
 ### Prerequisites:
 1. Jenkins don't work properly on java 9
