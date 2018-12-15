@@ -12,10 +12,11 @@
 * What is Meant by Continuous Integration?
 
 ### Continuous Integration
-Is the software engineering practice, of merging all developers working copies to a shared mainline, several tomes a day
+_"Is a software engineering practice, of merging all developers working copies to a shared mainline, several tomes a day"
 
+### Continuous Delivery (CD or CDE):
+_"Is a software engineering approach in which teams produce software in short cycles, ensuring that the software can be reliably released at any time" _
 
 ### Prerequisites:
 1. Jenkins don't work properly on java 9
 2. Install java 8/JRE
-3. 
