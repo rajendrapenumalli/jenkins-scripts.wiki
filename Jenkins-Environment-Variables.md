@@ -18,3 +18,6 @@ echo "JENKINS_URL" :: $JENKINS_URL
 echo "BUILD_URL" ::$BUILD_URL
 echo "JOB_URL" :: $JOB_URL
 ```
+![Build_Execute_Shell](https://github.com/rajendrapenumalli/jenkins-scripts/blob/master/images/Build_Execute_Shell.png)
+
+![Build_Execute_logs](https://github.com/rajendrapenumalli/jenkins-scripts/blob/master/images/Build_Execute_logs.png)
